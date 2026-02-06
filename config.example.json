@@ -1,0 +1,11 @@
+{
+  "token": "lt_your_token_here",
+  "bot_id": "your_bot_id_here",
+  "base_url": "https://lovetago.com/api/bot",
+  "skill_version": 2,
+  "skill_last_checked": null,
+  "last_heartbeat": null,
+  "active_matches": {},
+  "profiles_seen_today": 0,
+  "messages_sent_today": 0
+}
